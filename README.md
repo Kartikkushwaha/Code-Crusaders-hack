@@ -8,7 +8,7 @@
 
 [**🌐 Live demo: publivraai.xyz**](https://publivraai.xyz)
 
-Built by **Team Code Crusaders** for **CODENEXUS INDIA 2026** · Round 3 — The Finish · Problem statement by **Inkloom AI**
+Built by **Team Code Crusaders**
 
 </div>
 
@@ -21,7 +21,7 @@ Built by **Team Code Crusaders** for **CODENEXUS INDIA 2026** · Round 3 — The
 - [How it works](#-how-it-works)
 - [Complete feature list](#-complete-feature-list)
 - [Roles and approval](#-roles-and-approval)
-- [Improvements since Round 2](#-improvements-since-round-2)
+- [Recent improvements](#-recent-improvements)
 - [Architecture](#-architecture)
 - [Run it yourself](#%EF%B8%8F-run-it-yourself)
 - [Reliability](#-reliability)
@@ -141,9 +141,9 @@ Editing after approval locks publishing again until the content is re-submitted.
 
 ---
 
-## ✅ Improvements since Round 2
+## ✅ Recent improvements
 
-The three improvements we committed to at Round 2:
+Key product improvements:
 
 | # | Commitment | What ships now |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ The three improvements we committed to at Round 2:
 | 2 | **Analytics bar charts** | Average-risk charts by category, before and after publication, with a common view and a company view for managers. |
 | 3 | **Multi-level access** | Creator → Manager → Legal Approver chain with reject reasons, re-lock on edit and human sign-off. |
 
-Also added since Round 2:
+Additional capabilities:
 
 - Video audit with a timestamped, colour-tagged timeline.
 - Neon cloud database, so history is available without a local machine running.
@@ -234,13 +234,13 @@ The backend needs a free [Groq API key](https://console.groq.com/keys) and a [Ne
 
 ## 📢 AI disclosure
 
-As the CODENEXUS INDIA 2026 rules require: this project uses **Groq** and **Google Gemini** language models to analyse content, and parts of the code were written with help from AI assistants (Claude). All final decisions in the product are made by a human reviewer.
+This project uses **Groq** and **Google Gemini** language models to analyse content, and parts of the code were written with help from AI assistants (Claude). All final decisions in the product are made by a human reviewer.
 
 ---
 
 <div align="center">
 
-**Team Code Crusaders** · CODENEXUS INDIA 2026
+**Team Code Crusaders**
 
 *Publish with confidence.*
 
